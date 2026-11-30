@@ -4,7 +4,7 @@
   <groupId>com.tilab.jade</groupId>
   <artifactId>jade</artifactId>
   <packaging>jar</packaging>
-  <version>4.5.1-8</version>
+  <version>5.0.0</version>
   <name>jade</name>
   <url>http://jade.tilab.com/</url>
   <scm>
